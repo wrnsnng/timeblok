@@ -134,7 +134,8 @@ export default function App() {
       </main>
 
       <footer className={styles.footer}>
-        <span>Built with focus. No account needed. Your data stays in your browser.</span>
+        <span>Your data stays in your browser.</span>
+        <a href="https://common-tools.co" target="_blank" rel="noopener noreferrer" className={styles.footerBrand}>Common Tools Co.</a>
       </footer>
     </div>
   )
